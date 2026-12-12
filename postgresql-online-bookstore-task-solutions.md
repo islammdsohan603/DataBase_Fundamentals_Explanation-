@@ -8,6 +8,11 @@
 
 ------------------------------------------------------------------------
 
+## ERD Draw links
+
+https://drawsql.app/draw?t=d797687b-b26e-43ac-879a-d9ab80d03536&view=1
+
+
 ## 1. Project Overview
 
 এই প্র্যাকটিস টাস্কে একটি Online Bookstore Database ব্যবহার করে ১০টি SQL
