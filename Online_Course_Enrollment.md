@@ -133,3 +133,19 @@ VALUES
 (14, 4, 4, '2023-06-08', 85, 54.99),
 (15, 5, 5, '2023-06-09', 60, 79.99); 
 
+4. Verify Data
+SELECT * FROM students;
+
+SELECT * FROM courses;
+
+SELECT * FROM enrollments;
+
+
+Expected Records
+Table	Total Records
+students	10
+courses	8
+enrollments	15
+
+
+মনে রেখো: তোমার enrollments টেবিলের Foreign Key-গুলো সঠিকভাবে কাজ করছে কি না, সেটি নিশ্চিত করতে আগে students এবং courses-এ ডেটা Insert করতে হবে। তারপর enrollments-এ Insert করবে।
