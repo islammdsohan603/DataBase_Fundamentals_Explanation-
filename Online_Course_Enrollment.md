@@ -1,7 +1,10 @@
  ## Online Course Enrollment
 
- 
- 
+
+ ## DataBase Desgin 
+
+
+ ![alt text](image-2.png)
   
   -- TABLE 1: Students
 
